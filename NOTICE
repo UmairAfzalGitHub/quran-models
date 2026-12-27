@@ -1,8 +1,10 @@
 Quran recitation models for whisper.cpp
 
-These files are GGML conversions of tarteel-ai/whisper-tiny-ar-quran
-(https://huggingface.co/tarteel-ai/whisper-tiny-ar-quran), licensed under the
-Apache License 2.0. That model is a fine-tune of OpenAI Whisper tiny
+These files are GGML conversions of tarteel-ai/whisper-tiny-ar-quran and
+tarteel-ai/whisper-base-ar-quran
+(https://huggingface.co/tarteel-ai/whisper-tiny-ar-quran,
+https://huggingface.co/tarteel-ai/whisper-base-ar-quran), licensed under the
+Apache License 2.0. Those models are fine-tunes of OpenAI Whisper tiny and base
 (https://github.com/openai/whisper), licensed under the MIT License
 (see LICENSE-whisper-MIT.txt).
 
