@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "quran-tiny-q5_1",
+      "name": "Quran recitation (small)",
+      "engine": "whisper.cpp",
+      "language": "ar",
+      "size": 32152673,
+      "sha256": "af8dfdd73c60b32e4e6d72e98e095e33fbeb04b9d39508580d051aa28202c646",
+      "url": "https://github.com/UmairAfzalGitHub/quran-models/releases/download/v1/ggml-quran-tiny-q5_1.bin"
+    }
+  ]
+}
